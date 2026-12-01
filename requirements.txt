@@ -1,0 +1,3 @@
+httpx
+aiogram>=3
+pytest

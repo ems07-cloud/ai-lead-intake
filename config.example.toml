@@ -1,0 +1,12 @@
+# Скопируйте в config.toml. Секреты можно задать переменными: BOT_TOKEN, LLM_API_KEY, B24_WEBHOOK_URL.
+bot_token = "123456:замените-на-токен-бота"
+manager_chat_id = 100000001          # чат менеджера, куда приходят сводки
+db_path = "intake.sqlite3"
+
+[llm]                                 # любой сервис с OpenAI-совместимым API
+base_url = "https://llm.example.ru/v1"
+api_key = "замените-на-ключ"
+model = "имя-модели"
+
+[bitrix24]
+webhook_url = "https://example.bitrix24.ru/rest/1/код_вебхука/"   # входящий веб-хук с правом crm
